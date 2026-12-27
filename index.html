@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>OKU 15 共筆與試題</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="OKU 共筆"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#52264e"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" type="image/png" href="icon-192.png"><link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#17121a);--card:light-dark(#fff,#221b26);--ink:light-dark(#1d1520,#f1ebf3);--dim:light-dark(#625768,#b5a9ba);--line:light-dark(#ddd5e0,#40354a);--soft:light-dark(#f5f0f6,#2a2130);
+--brand:light-dark(#52264e,#6b3565);--link:light-dark(#6f2f69,#e3a8dc);--hl:#ffd93b;--mk:light-dark(#fff0a3,#5e4e0c);
+--good:light-dark(#14693a,#7fd6a0);--goodbg:light-dark(#e6f5eb,#16301f);--bad:light-dark(#b3261e,#ffa79f);--badbg:light-dark(#fdebe9,#3b1916);--red:light-dark(#c2150c,#ff8d84);--blue:light-dark(#1459b3,#92c0ff);--fs:17px}
+:root[data-theme=light],:root[data-mode=light]{color-scheme:light}:root[data-theme=dark],:root[data-mode=dark]{color-scheme:dark}
+:root[data-mode=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;overflow-wrap:anywhere}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--hl);outline-offset:2px}h1:focus,h2:focus{outline:none}
+h1,h2,h3{line-height:1.3;margin:0}p{margin:0}
+.w{max-width:720px;margin:auto;padding-inline:max(16px,env(safe-area-inset-left)) max(16px,env(safe-area-inset-right))}
+.top{background:var(--brand);color:#fff;padding-top:calc(20px + env(safe-area-inset-top));padding-bottom:20px}
+.top h1{font-size:32px;font-weight:800;line-height:1.1}
+.top p{opacity:.92;margin-top:6px;font-size:16px}
+.stat{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 0}.stat dt{font-size:14px;opacity:.9}.stat dd{margin:0;font-size:25px;font-weight:800;font-variant-numeric:tabular-nums;line-height:1.25}
+.btn{display:flex;align-items:center;justify-content:center;min-height:54px;width:100%;border-radius:14px;padding:10px 18px;font-size:18px;font-weight:700;text-align:center}
+.pri{background:var(--brand);color:#fff}.pri:disabled{background:var(--line);color:var(--dim)}.sec{border:2px solid var(--line);background:var(--card)}.hi{background:var(--hl);color:#1d1520}
+.btn:active,.row:active{opacity:.75}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;min-height:44px;padding:0 16px;border-radius:22px;border:2px solid var(--line);font-size:16px;font-weight:600;white-space:nowrap}.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.sh{font-size:20px;font-weight:800;margin:26px 0 4px}
+.row{display:flex;gap:14px;align-items:flex-start;width:100%;text-align:left;padding:14px 0;border-bottom:1px solid var(--line);min-height:64px}
+.no{flex:none;width:44px;font-size:24px;font-weight:800;line-height:1.25;color:var(--link);font-variant-numeric:tabular-nums}
+.row b{display:block;font-size:17px;line-height:1.4;font-weight:700}.row small{display:block;font-size:14.5px;color:var(--dim);line-height:1.5;margin-top:2px}
+.rd{background:var(--hl);color:#1d1520;border-radius:5px;padding:0 6px;font-weight:700}
+.off{opacity:.62}
+nav.tab{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:20}
+nav.tab div{max-width:720px;margin:auto;display:grid;grid-template-columns:repeat(4,1fr)}
+nav.tab button{min-height:58px;font-size:14px;font-weight:600;color:var(--dim);display:grid;place-items:center;align-content:center;gap:2px}nav.tab button[aria-current=page]{color:var(--link);font-weight:800}
+nav.tab svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+main{padding-bottom:110px}
+.bar{position:sticky;top:0;z-index:15;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.bar .in{display:flex;align-items:center;gap:6px;min-height:52px}.bar .in span{flex:1;font-weight:700;font-size:16px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}
+.ib{min-width:48px;min-height:48px;padding:0 6px;font-weight:700;color:var(--link);font-size:16px;white-space:nowrap}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--brand);border-radius:12px;overflow:hidden;margin:14px 0}.seg button{min-height:46px;font-weight:700;font-size:17px}.seg [aria-pressed=true]{background:var(--brand);color:#fff}
+.meta{font-size:15px;color:var(--dim)}
+.prog{height:5px;background:var(--line)}.prog i{display:block;height:100%;background:var(--hl)}
+/* note */
+.note{font-size:var(--fs);line-height:1.75}
+.note h2{font-size:1.4em;font-weight:800;margin:1.7em 0 .5em;padding-bottom:.25em;border-bottom:4px solid var(--hl)}
+.note h3{font-size:1.18em;font-weight:800;margin:1.5em 0 .4em;color:var(--link)}.note h4{font-size:1.05em;margin:1.2em 0 .3em}
+.note p{margin:.7em 0}.note ul,.note ol{padding-left:1.45em;margin:.4em 0}.note li{margin:.3em 0}.note li li{font-size:.985em}
+.note ul ul,.note ol ol,.note ul ol,.note ol ul{padding-left:1.15em}
+.note ol[type=a]{list-style:lower-alpha}.note ol[type=i]{list-style:lower-roman}.note ol[type=A]{list-style:upper-alpha}
+.note [data-l="1"]{margin-left:.9em}.note [data-l="2"]{margin-left:1.8em}.note [data-l="3"]{margin-left:2.7em}.note [data-l="4"],.note [data-l="5"],.note [data-l="6"]{margin-left:3.4em}
+.note blockquote{margin:.5em 0;padding-left:.9em;border-left:3px solid var(--line)}
+.note mark,b.y{background:var(--mk);color:inherit;font-weight:inherit;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+b.r{color:var(--red);font-weight:inherit}b.c{color:var(--blue);font-weight:inherit}
+.note img{display:block;max-width:100%;height:auto;margin:.8em auto;border-radius:8px;background:#fff;cursor:zoom-in}
+.tw{overflow-x:auto;margin:1em 0;border:1px solid var(--line);border-radius:10px}.note table{border-collapse:collapse;width:100%;font-size:.88em;line-height:1.55}.note td,.note th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;min-width:92px;font-weight:inherit}.note thead th{background:var(--soft);font-weight:700}.note td p,.note th p{margin:.2em 0}.note td img,.note th img{min-width:240px}
+.note tr>:only-child{min-width:0}
+.note hr{border:0;border-top:1px solid var(--line);margin:1.6em 0}
+.note details{margin:1.6em 0;border:1px solid var(--line);border-radius:12px;padding:0 14px;font-size:.88em}.note summary{min-height:50px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.note math{overflow-x:auto}
+.hit{outline:3px solid var(--hl);outline-offset:4px;border-radius:4px}
+/* quiz */
+.tagx{display:inline-block;font-size:14px;font-weight:700;border-radius:6px;padding:1px 8px;background:var(--soft);color:var(--dim);margin:0 6px 6px 0}.tagx.k{background:var(--hl);color:#1d1520}
+.stem{font-size:19px;font-weight:700;line-height:1.6;white-space:pre-line;margin-top:6px}
+.op{border:2px solid var(--line);border-radius:16px;padding:14px;margin-top:14px;background:var(--card)}.op.g{border-color:var(--good);background:var(--goodbg)}.op.b{border-color:var(--bad);background:var(--badbg)}
+.op .t{display:flex;gap:12px}.op .t b{font-size:18px;font-weight:800}
+.yn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.yn button{min-height:54px;border:2px solid var(--line);border-radius:12px;font-weight:700;font-size:18px;background:var(--bg)}.yn [aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:#fff}
+.op .v{font-weight:800;margin-top:10px}.g .v{color:var(--good)}.b .v{color:var(--bad)}.op .y{margin-top:4px;white-space:pre-line}
+.res{border-radius:16px;padding:12px 16px;margin-top:16px;background:var(--goodbg);color:var(--good)}.res.b{background:var(--badbg);color:var(--bad)}.res b{font-size:22px;display:block;font-weight:800}
+.exp{margin-top:20px;padding:16px;border-radius:16px;background:var(--soft)}.exp h3{font-size:18px;margin-bottom:6px}.exp p{white-space:pre-line;margin-top:8px}.exp img{max-width:100%;border-radius:8px;background:#fff;display:block;margin-top:8px}
+.foot{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:10px 0 calc(14px + env(safe-area-inset-bottom));z-index:20}
+.card{border:2px solid var(--line);border-radius:16px;padding:16px;margin-top:14px}.card h3{font-size:18px}.card .btn{margin-top:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+input[type=search],textarea{width:100%;border:2px solid var(--line);border-radius:14px;background:var(--card);padding:12px 14px;font-size:17px;min-height:52px}
+dialog{border:0;border-radius:18px;background:var(--bg);color:var(--ink);padding:0;width:calc(100% - 24px);max-width:560px;max-height:82dvh;overflow:auto}dialog::backdrop{background:#000a}
+dialog .hd2{position:sticky;top:0;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:10px 8px 6px 18px;font-size:19px;font-weight:800}
+dialog .bd{padding:4px 18px 22px}
+.toc button{display:block;width:100%;text-align:left;min-height:46px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16.5px;line-height:1.45}.toc .l2{font-weight:800}.toc .l3{padding-left:14px}.toc .l4{padding-left:28px;color:var(--dim)}
+#lb{width:100%;max-width:none;height:100dvh;max-height:none;border-radius:0;background:#000;margin:0;overflow:auto;touch-action:pan-x pan-y pinch-zoom}#lb img{display:block;margin:auto;max-width:none;background:#fff}#lb .cl{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;background:#fff;color:#111;border-radius:24px;min-height:48px;padding:0 18px;font-weight:700;z-index:3}#lb .zm{position:fixed;bottom:calc(18px + env(safe-area-inset-bottom));left:0;right:0;display:flex;gap:10px;justify-content:center;z-index:3}#lb .zm button{background:#fff;color:#111;border-radius:24px;min-height:48px;min-width:72px;font-weight:700}
+.sr mark{background:var(--mk);color:inherit}
+.warn{background:var(--badbg);color:var(--bad);border-radius:12px;padding:12px 14px;margin-top:14px;font-size:16px}
+@media(prefers-reduced-motion:no-preference){html.sm{scroll-behavior:smooth}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top);background:var(--brand);z-index:16}
+</style>
+<script>try{const m=localStorage.getItem('oku-notes-mode');if(m==='light'||m==='dark')document.documentElement.dataset.mode=m;const f=+localStorage.getItem('oku-notes-fs');if(f>=15&&f<=23)document.documentElement.style.setProperty('--fs',f+'px')}catch(e){}</script>
+</head>
+<body>
+<div id="app"><p class="w" style="padding-block:24px">載入中…</p></div>
+<dialog id="dlg"></dialog><dialog id="lb" aria-label="圖片放大"></dialog>
+<script id="ix" type="application/json">{"ch":[{"id":"01","n":1,"t":"Orthopaedic Research","p":"3","g":"楊俊臻 (R2 林長)","r":"高博庠 (R4 林長)","s":0,"note":1,"q":10},{"id":"02","n":2,"t":"Biostatistics","p":"13","g":"嚴竑寬 (R3 台大)","r":"曾鼎恩 (R4 台大)","s":0,"note":1,"q":20},{"id":"03","n":3,"t":"Orthopaedic Patient Safety: Core Competencies and Communication Skills","p":"19","g":"蘇致騏 (R2 台大)","r":"劉瀚璡 (R4 台大)","s":0,"note":1,"q":20},{"id":"04","n":4,"t":"Regulation of Orthopaedic Products","p":"35","g":"賴毅祥 (R3 台大)","r":"魏瑞廷(R4 高長)","s":0,"note":1,"q":20},{"id":"05","n":5,"t":"Healthcare Policy","p":"43","g":"彭偉倫 (R3 馬偕)","r":"向禹霖 (R4 馬偕)","s":0,"note":1,"q":20},{"id":"06","n":6,"t":"Coagulation and Blood Management","p":"51","g":"嚴宏和 (R2 台大)","r":"陳永宗 (R4 台大)","s":0,"note":1,"q":10},{"id":"07","n":7,"t":"Musculoskeletal Biomechanics and Biomaterials","p":"67","g":"洪啟倫 (R2 台大)","r":"李揚 (R3 台大)","s":0,"note":1,"q":10},{"id":"08","n":8,"t":"Musculoskeletal Imaging Principles","p":"81","g":"胡宸彰 (R2 台大)","r":"顏久智 (R3 台大)","s":0,"note":1,"q":10},{"id":"09","n":9,"t":"Perioperative Patient Optimization","p":"97","g":"朱柏睿 (R2 台大)","r":"洪敦昱 (R3 台大)","s":0,"note":1,"q":20},{"id":"10","n":10,"t":"New Technology in Orthopaedic Surgery: Robotics, Navigation, Augmented Reality, and Virtual Reality","p":"119","g":"林君儒 (R2 林長)","r":"高博庠 (R4 林長)","s":0,"note":1,"q":10},{"id":"11","n":11,"t":"New Technology in Orthopaedic Surgery: Artificial Intelligence and Machine Learning","p":"129","g":"吳東諺 (R3 三總松山)","r":"方靖捷 (R4 三總)","s":0,"note":1,"q":20},{"id":"12","n":12,"t":"Remote Patient Monitoring in Orthopaedic Surgery","p":"145","g":"李昆翰 (R3 北榮)","r":"郭旻翰 (R4 北榮)","s":0,"note":1,"q":20},{"id":"13","n":13,"t":"Structure and Biology of Normal and Diseased Bone","p":"155","g":"許哲瑜 (R3 三總)","r":"徐寶盛 (R4 三總)","s":1,"note":1,"q":10},{"id":"14","n":14,"t":"Biomaterials and Implants: Regenerative Engineering Approaches for Orthopaedics","p":"175","g":"陳建均 (R3 北榮)","r":"郭旻翰 (R4 北榮)","s":1,"note":1,"q":10},{"id":"15","n":15,"t":"Musculoskeletal Mechanics and Kinesiology","p":"183","g":"林伯雋 (R2 三總)","r":"趙定軒 (R4 三總)","s":1,"note":1,"q":20},{"id":"16","n":16,"t":"Normal and Abnormal Fracture Healing","p":"199","g":"巫峻宇 (R3 高榮)","r":"蔡岳享 (R4 高榮)","s":1,"note":1,"q":20},{"id":"17","n":17,"t":"Articular Cartilage Biology, Osteoarthritis, Biologics, and Stem Cell Therapy","p":"209","g":"陳新和 (R2 三總)","r":"林學群 (R3 三總)","s":1,"note":1,"q":20},{"id":"18","n":18,"t":"Muscle and Nerve Disorders","p":"223","g":"楊子化 (R2 三總)","r":"洪煜敦 (R3 三總)","s":1,"note":1,"q":20},{"id":"19","n":19,"t":"Orthopaedic Infections and Microbiology","p":"237","g":"張旭旻 (R3 高榮)","r":"邱璿 (R4 高長)","s":1,"note":1,"q":10},{"id":"20","n":20,"t":"Application of Three-Dimensional Printing to Orthopaedic Surgery","p":"247","g":"李凱星 (R3 中國)","r":"莊宗哲 (R3 嘉基)","s":1,"note":1,"q":25},{"id":"21","n":21,"t":"Inflammation and Immunology in Osteoarthritis","p":"255","g":"吳同 (R2 馬偕)","r":"楊庭霽 (R4 馬偕)","s":1,"note":1,"q":10},{"id":"22","n":22,"t":"Polytrauma Care","p":"271","g":"李冠勳 (R2 馬偕)","r":"廖鍇澔 (R4 馬偕)","s":2,"note":0,"q":0},{"id":"23","n":23,"t":"Management of Open Fractures","p":"285","g":"童唯恩 (R3 雙和)","r":"洪士峯 (R3 部桃)","s":2,"note":1,"q":20},{"id":"24","n":24,"t":"Upper Extremity Trauma","p":"295","g":"蔡秉錡 (R2 馬偕)","r":"蕭宇綸 (R3 馬偕)","s":2,"note":1,"q":10},{"id":"25","n":25,"t":"Lower Extremity Trauma","p":"311","g":"陳躍升 (R3 北榮)","r":"張瑋麟 (R4 北榮)","s":2,"note":0,"q":0},{"id":"26","n":26,"t":"Pelvic Trauma","p":"327","g":"呂鈞瀚 (R2 北榮)","r":"田堉宏 (R4 北榮)","s":2,"note":1,"q":20},{"id":"27","n":27,"t":"Shoulder Anatomy and Biomechanics, Clinical Evaluation, and Imaging","p":"347","g":"徐睿辰 (R3 雙和)","r":"林徹 (R4 雙和)","s":3,"note":1,"q":20},{"id":"28","n":28,"t":"Rotator Cuff Disease, Calcific Tendinitis, and Adhesive Capsulitis","p":"357","g":"楊怡歆 (R2 北榮)","r":"蔡濟伍 (R4 北榮)","s":3,"note":1,"q":20},{"id":"29","n":29,"t":"Shoulder Injuries in the Throwing Athlete and Glenohumeral Instability","p":"373","g":"陳宇安 (R2 北榮)","r":"黃彥鈞 (R4 北榮)","s":3,"note":1,"q":10},{"id":"30","n":30,"t":"Shoulder Arthritis and Arthroplasty","p":"387","g":"黃重嘉 (R2 北榮)","r":"徐震寰 (R3 北榮)","s":3,"note":1,"q":10},{"id":"31","n":31,"t":"Anatomy, Biomechanics, Physical Examination, and Imaging of the Elbow","p":"411","g":"吳昶霖 (R2 北榮)","r":"周建宏 (R3 北榮)","s":4,"note":1,"q":10},{"id":"32","n":32,"t":"Elbow Degenerative Conditions and Nerve Disorders","p":"425","g":"邱品叡 (R3 中榮)","r":"王文謙 (R4 中榮)","s":4,"note":1,"q":20},{"id":"33","n":33,"t":"Elbow Tendinopathy, Throwing Injuries, and Ligament Reconstruction","p":"443","g":"傅一修 (R2 中榮)","r":"呂曉瑜 (R4 中榮)","s":4,"note":1,"q":10},{"id":"34","n":34,"t":"Elbow Arthroscopy and Chondral Lesions","p":"461","g":"劉政昇 (R2 中榮)","r":"吳聲周 (R4 中榮)","s":4,"note":1,"q":10},{"id":"35","n":35,"t":"Anatomy, Clinical Examination, and Imaging of the Hand and Wrist","p":"477","g":"易士丞 (R3 馬偕)","r":"向禹霖 (R4 馬偕)","s":5,"note":1,"q":20},{"id":"36","n":36,"t":"Bone and Soft-Tissue Infections and Vascular Conditions of the Hand and Wrist","p":"483","g":"陳大約 (R3 中國)","r":"黃建霖 (R4 中國)","s":5,"note":1,"q":20},{"id":"37","n":37,"t":"Hand and Wrist Arthritis","p":"491","g":"吳念臻 (R2 亞東)","r":"黃煜博 (R4 亞東)","s":5,"note":1,"q":20},{"id":"38","n":38,"t":"Nerve Conditions of the Hand and Wrist","p":"499","g":"李忠諺 (R2 中榮)","r":"江懿旌 (R3 中榮)","s":5,"note":1,"q":20},{"id":"39","n":39,"t":"Ligament Injuries of the Hand and Wrist","p":"511","g":"羅棋 (R3 花慈)","r":"林博元 (R4 花慈)","s":5,"note":1,"q":60},{"id":"40","n":40,"t":"Tendon Injuries and Tendinopathies of the Hand and Wrist","p":"529","g":"陳秉寬 (R2 花慈)","r":"蕭聖獻 (R4 花慈)","s":5,"note":1,"q":20},{"id":"41","n":41,"t":"Hand and Wrist Injuries, Fractures, and Reconstruction—Changing Fixation Paradigms","p":"543","g":"林子敬 (R2 花慈)","r":"戴華勇 (R3 花慈)","s":5,"note":1,"q":0},{"id":"42","n":42,"t":"Microsurgery and Replantation","p":"559","g":"葉承翰 (R3 嘉長)","r":"鄒昀叡 (R4 嘉長)","s":5,"note":1,"q":10},{"id":"43","n":43,"t":"Anatomy and Biomechanics, Evaluation, Clinical Examination, and Imaging of the Hip","p":"571","g":"鍾譯霆 (R2 中國)","r":"盧雋康 (R4 中國)","s":6,"note":1,"q":10},{"id":"44","n":44,"t":"Hip Preservation","p":"585","g":"沈顯宸 (R2 部桃)","r":"顧凱鈞 (R4 部桃)","s":6,"note":1,"q":20},{"id":"45","n":45,"t":"Muscular, Neurovascular, and Soft-Tissue Conditions of the Hip","p":"593","g":"戴廷軒 (R3 高醫)","r":"郭晏甄 (R4 高醫)","s":6,"note":0,"q":0},{"id":"46","n":46,"t":"End-Stage Hip Degeneration and Hip Reconstruction","p":"601","g":"謝才暘 (R2 嘉長)","r":"許芸溱 (R3 高長)","s":6,"note":1,"q":10},{"id":"47","n":47,"t":"Ligament Injuries of the Knee","p":"613","g":"黃偉倫 (R2 中國)","r":"程宇麟 (R4 中國)","s":7,"note":1,"q":10},{"id":"48","n":48,"t":"Knee Articular Cartilage Defects and Cartilage Restoration","p":"635","g":"蘇倬皞 (R2 北慈)","r":"黃裕文 (R4 北慈)","s":7,"note":0,"q":0},{"id":"49","n":49,"t":"Meniscal Pathology, Repair, and Transplant","p":"645","g":"周競新 (R2 北慈)","r":"黃裕文 (R4 北慈)","s":7,"note":0,"q":0},{"id":"50","n":50,"t":"Knee Arthritis and Reconstruction","p":"655","g":"蘇凱里 (R3 高醫)","r":"陳彥光 (R4 高長)","s":7,"note":1,"q":10},{"id":"51","n":51,"t":"Patellofemoral Instability","p":"665","g":"詹凱翔 (R2 部桃)","r":"楊宗霖 (R3 部桃)","s":7,"note":1,"q":20},{"id":"52","n":52,"t":"Malalignment and Osteotomies of the Knee","p":"677","g":"黃永碩 (R3 奇美)","r":"吳柏寬 (R4 奇美)","s":7,"note":1,"q":20},{"id":"53","n":53,"t":"Foot and Ankle Anatomy and Biomechanics","p":"693","g":"饒文育 (R2 奇美)","r":"蔡承恩 (R4 奇美)","s":8,"note":1,"q":20},{"id":"54","n":54,"t":"Degenerative Conditions and Osteonecrosis of the Foot and Ankle","p":"705","g":"陳彥丞 (R2 亞東)","r":"林青雪 (R3 亞東)","s":8,"note":1,"q":0},{"id":"55","n":55,"t":"The Diabetic Foot","p":"715","g":"廖奕翔 (R2 嘉基)","r":"劉孟宇 (R4 嘉基)","s":8,"note":1,"q":20},{"id":"56","n":56,"t":"Foot and Ankle Reconstruction","p":"723","g":"曾偉誠 (R2 高醫)","r":"陳禹先 (R4 高醫)","s":8,"note":1,"q":10},{"id":"57","n":57,"t":"Spine Anatomy","p":"743","g":"謝怡徹 (R2 高醫)","r":"陳宣孚 (R4 高醫)","s":9,"note":1,"q":10},{"id":"58","n":58,"t":"Spinal Evaluation","p":"761","g":"沈昱辰 (R2 高醫)","r":"王韋傑 (R3 高醫)","s":9,"note":1,"q":20},{"id":"59","n":59,"t":"Cervical Degenerative Diseases","p":"769","g":"于孟君 (R3 北醫)","r":"吳光元 (R4 北醫)","s":9,"note":1,"q":20},{"id":"60","n":60,"t":"Thoracolumbar Degenerative Disease","p":"785","g":"張傑崴 (R2 北醫)","r":"吳雨恩 (R4 彰基)","s":9,"note":1,"q":20},{"id":"61","n":61,"t":"Thoracolumbar Minimally Invasive Surgical Techniques","p":"795","g":"楊茂溢 (R3 新光)","r":"祁慕杰 (R4 新光)","s":9,"note":1,"q":10},{"id":"62","n":62,"t":"Spinal Column Infections","p":"803","g":"林承毅 (R2 新光)","r":"林暉恩 (R4 萬芳)","s":9,"note":1,"q":0},{"id":"63","n":63,"t":"Current Concepts in Primary Benign, Primary Malignant, and Metastatic Tumors of the Spine","p":"817","g":"莊友均 (R3 義大)","r":"王丞祐 (R4 義大)","s":9,"note":1,"q":20},{"id":"64","n":64,"t":"Spine Trauma","p":"835","g":"洪靖傑 (R3 義大)","r":"劉奎佑 (R3 義大)","s":9,"note":1,"q":20},{"id":"65","n":65,"t":"Adult Spinal Deformity","p":"847","g":"楊松燁 (R2 彰基)","r":"黃祿崴 (R4 彰基)","s":9,"note":1,"q":20},{"id":"66","n":66,"t":"Pediatric Shoulder, Upper Arm, and Elbow Trauma","p":"861","g":"楊子毅 (R3 彰基)","r":"王彥翔 (R3 彰基)","s":10,"note":1,"q":20},{"id":"67","n":67,"t":"Pediatric Forearm, Wrist, and Hand Trauma","p":"877","g":"許祐嘉 (R3 成大)","r":"池同晞 (R4 成大)","s":10,"note":1,"q":10},{"id":"68","n":68,"t":"Congenital Disorders of the Upper Limb","p":"889","g":"蔡依倫 (R2 成大)","r":"林郁軒 (R4 成大)","s":10,"note":1,"q":0},{"id":"69","n":69,"t":"Pediatric Pelvis, Hip, and Femur Trauma","p":"907","g":"曾翰柏 (R2 成大)","r":"黃姿晴 (R4 成大)","s":10,"note":1,"q":10},{"id":"70","n":70,"t":"Pediatric Knee, Leg, Ankle, and Foot Fractures","p":"923","g":"鄭筱譯 (R2 成大)","r":"李登宏 (R3 成大)","s":10,"note":1,"q":10},{"id":"71","n":71,"t":"Pediatric Hip Disorders","p":"941","g":"陳瑜萍 (R2 嘉基)","r":"何旻學 (R3 嘉基)","s":10,"note":1,"q":10},{"id":"72","n":72,"t":"Pediatric Lower Extremity and Foot Disorders","p":"961","g":"盧億 (R3 林長)","r":"朱峻廷 (R4 林長)","s":10,"note":1,"q":25},{"id":"73","n":73,"t":"Pediatric Athletic Injuries","p":"981","g":"林耕毅 (R2 林長)","r":"黃楷玲 (R4 林長)","s":10,"note":1,"q":20},{"id":"74","n":74,"t":"Pediatric Spine Disorders and Trauma","p":"999","g":"劉皓宇 (R3 林長)","r":"黃昱瑞 (R4 林長)","s":10,"note":0,"q":10},{"id":"75","n":75,"t":"Skeletal Dysplasias, Connective Tissue Disorders, and Other Genetic Conditions","p":"1013","g":"林靖為 (R2 林長)","r":"陳以周 (R4 林長)","s":10,"note":1,"q":10},{"id":"76","n":76,"t":"Pediatric Neuromuscular Disorders","p":"1031","g":"方品捷 (R2 林長)","r":"張孟偉 (R4 林長)","s":10,"note":1,"q":10},{"id":"77","n":77,"t":"Pediatric Musculoskeletal Infection, Inflammatory Conditions, and Nonaccidental Trauma","p":"1043","g":"楊苓 (R2 林長)","r":"陳昱稀 (R4 秀傳)","s":10,"note":1,"q":10},{"id":"78","n":78,"t":"Evaluation and Management of Musculoskeletal Tumors","p":"1061","g":"余秉穎 (R2 高榮)","r":"黃冠宇 (R4 高榮)","s":11,"note":1,"q":10},{"id":"79","n":79,"t":"Benign Bone Tumors and Tumorlike Conditions of Bone","p":"1071","g":"梁庭翰 (R2 高榮)","r":"蔡竣昇 (R3 高榮)","s":11,"note":1,"q":10},{"id":"80","n":80,"t":"Sarcomas of Bone","p":"1087","g":"陳育三 (R2 雙和)","r":"黃靜晟 (R4 雙和)","s":11,"note":1,"q":20},{"id":"81","n":81,"t":"Metastatic Tumors of Bone","p":"1105","g":"","r":"王昱鈞 (R4 雙和)","s":11,"note":1,"q":19},{"id":"82","n":82,"t":"Benign Soft-Tissue Tumors and Masses","p":"1123","g":"何嘉恩 (R2 雙和)","r":"賴柏任 (R3 雙和)","s":11,"note":1,"q":10},{"id":"83","n":83,"t":"Soft-Tissue Sarcomas","p":"1133","g":"汪欣漢 (R2 嘉長)","r":"周偉庭 (R4 嘉長)","s":11,"note":1,"q":0}],"sec":[["1. General Topics","General"],["2. Translational Science and Emerging Technologies","基礎與轉譯"],["3. Trauma","創傷"],["4. Shoulder","肩"],["5. Elbow","肘"],["6. Hand and Wrist","手與腕"],["7. Hip and Femur","髖與股骨"],["8. Knee","膝"],["9. Foot and Ankle","足踝"],["10. Spine","脊椎"],["11. Pediatrics","兒童骨科"],["12. Oncology and Pathology","腫瘤"]],"nq":1169}</script>
+<script>
+{
+const X=JSON.parse(document.getElementById('ix').textContent),CH=X.ch,SEC=X.sec,by=Object.fromEntries(CH.map(c=>[c.id,c]));
+const KEY='oku-notes-v1',app=document.getElementById('app'),dlg=document.getElementById('dlg'),lb=document.getElementById('lb'),$=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rich=s=>esc(s).replace(/⟦(q[\w.]+)⟧/g,(m,k)=>QM[k]?`<img src="${QM[k]}" alt="詳解附圖">`:'');
+const L='ABCDE',pct=(a,b)=>b?Math.round(a/b*100):0,shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let canSave=true,Q=null,QM={},QI={},NT={},SR=null,view='home',cur=null,tab='note',sec=0,term='';
+// D.st[題目 id]=[作答次數, 全對次數, 答對選項數, 選項總數]
+const blank=()=>({st:{},wrong:[],read:{},pos:{},last:null,sets:{},ses:null,sec:0});
+const isO=o=>o&&typeof o==='object'&&!Array.isArray(o),okId=i=>/^\d\d-\d+-\d+$/.test(i);
+function clean(d){const r=blank();if(!isO(d))return r;
+ if(isO(d.st))for(const k in d.st){const v=d.st[k];if(okId(k)&&Array.isArray(v)&&v.length===4&&v.every(x=>Number.isFinite(x)&&x>=0)&&v[1]<=v[0]&&v[2]<=v[3])r.st[k]=v.map(Math.floor)}
+ if(Array.isArray(d.wrong))r.wrong=[...new Set(d.wrong)].filter(i=>typeof i==='string'&&okId(i));
+ for(const c of CH){if(isO(d.read)&&d.read[c.id])r.read[c.id]=1;if(isO(d.pos)&&d.pos[c.id]>0&&d.pos[c.id]<=1)r.pos[c.id]=+d.pos[c.id]}
+ if(isO(d.sets))for(const k in d.sets){const v=d.sets[k];if(/^\d\d-\d+$/.test(k)&&Array.isArray(v)&&v[1]>0)r.sets[k]=[+v[0]||0,+v[1]]}
+ if(by[d.last])r.last=d.last;if(d.sec>=0&&d.sec<SEC.length)r.sec=Math.floor(d.sec);
+ const s=d.ses;if(isO(s)&&Array.isArray(s.ids)&&s.ids.length&&s.ids.every(i=>typeof i==='string'&&okId(i))&&Array.isArray(s.ans)&&s.ans.every(Array.isArray)&&s.ans.length<=s.ids.length&&s.i>=0&&s.i<s.ids.length)r.ses={name:String(s.name||'測驗'),set:/^\d\d-\d+$/.test(s.set)?s.set:null,ch:by[s.ch]?s.ch:null,ids:s.ids,ans:s.ans,i:Math.floor(s.i),dr:isO(s.dr)?s.dr:{}};
+ return r}
+let D;try{localStorage.setItem(KEY+'-t','1');localStorage.removeItem(KEY+'-t');D=clean(JSON.parse(localStorage.getItem(KEY)||'null'))}catch(e){try{localStorage.setItem(KEY+'-t','1')}catch(_){canSave=false}D=blank()}
+sec=D.sec;
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(D))}catch(e){canSave=false}};
+const FV={"quiz.json":"92f333c737","qimg.json":"dd3f200dee","search.json":"ef3b9db711","n/01.json":"b89ea706ea","n/02.json":"3cb30d9265","n/03.json":"cfc11db233","n/04.json":"bc2597defc","n/05.json":"bd7bd74a94","n/06.json":"4d02439715","n/07.json":"6ffa9b0eb4","n/08.json":"ed4fb02465","n/09.json":"43da97dd75","n/10.json":"ab8e59c761","n/11.json":"e7db14e303","n/12.json":"49b8d54cc0","n/13.json":"a70ae65137","n/14.json":"8c18bc6346","n/15.json":"a11f3cb5fb","n/16.json":"0e2d8f62ec","n/17.json":"6bec65dc9b","n/18.json":"4d077d6748","n/19.json":"438206f630","n/20.json":"c5898fea4b","n/21.json":"d440cad59b","n/23.json":"32cb02104a","n/24.json":"367e0debff","n/26.json":"a546beb61a","n/27.json":"2591f51096","n/28.json":"02438fb4a1","n/29.json":"c875898bed","n/30.json":"0dc8e4bb0e","n/31.json":"8f21403d26","n/32.json":"e87efebcb5","n/33.json":"c4c2c43f78","n/34.json":"56d0060875","n/35.json":"8bff77df21","n/36.json":"b3b5761909","n/37.json":"82ba7efbe0","n/38.json":"ba71cfda14","n/39.json":"11fcc807ab","n/40.json":"0165f080a3","n/41.json":"b8923a55f7","n/42.json":"8be5cdf47a","n/43.json":"c863e3483e","n/44.json":"19c27883a9","n/46.json":"c58dfb99d6","n/47.json":"0836451151","n/50.json":"eb79664878","n/51.json":"268d4e0cd8","n/52.json":"353fd463fd","n/53.json":"b8e00a6e4c","n/54.json":"af74c7b657","n/55.json":"58a20a4570","n/56.json":"f4c9a088c8","n/57.json":"5a7c7e0074","n/58.json":"902b9e26f4","n/59.json":"225be847d1","n/60.json":"e805275343","n/61.json":"81e7e09a8c","n/62.json":"83569f1bcb","n/63.json":"d1ba8d2af3","n/64.json":"7eb0a37faa","n/65.json":"61471b3586","n/66.json":"264bdaafc5","n/67.json":"311708ec2d","n/68.json":"85051745b4","n/69.json":"1e42b9778d","n/70.json":"80cad8c862","n/71.json":"3042c4cbfd","n/72.json":"9f37b481ab","n/73.json":"b57f888680","n/75.json":"1d42c7adc2","n/76.json":"56dc526c88","n/77.json":"ff5aa46692","n/78.json":"5509208804","n/79.json":"3889c146b0","n/80.json":"23c5e110f5","n/81.json":"2a19360f00","n/82.json":"5ba46db5ba","n/83.json":"f486945727"},fu=u=>u+"?"+FV[u];
+const getJ=async u=>{const r=await fetch(fu(u));if(!r.ok)throw Error(r.status);return r.json()};
+async function loadQ(){if(Q)return;const[a1,a2]=await Promise.all([getJ('quiz.json'),getJ('qimg.json')]);QM=a2;Q=a1;for(const c in Q)Q[c].forEach((s,a)=>s.q.forEach((q,b)=>{const id=c+'-'+a+'-'+b;q.id=id;q.set=s;q.ch=c;QI[id]=q}));D.wrong=D.wrong.filter(i=>QI[i]);if(D.ses&&!D.ses.ids.every(i=>QI[i]))D.ses=null}
+async function offline(b){const say=t=>{const e=$('#ofs');if(e)e.textContent=t};if(!('caches'in window))return say('這個瀏覽器不支援離線保存。');b.disabled=true;let n=0,bad=0;
+ try{const c=await caches.open('oku-data'),U=Object.keys(FV).map(fu),N=U.length;const one=async()=>{for(let u;u=U.shift();){try{if(!await c.match(u))await c.add(u)}catch(e){bad++}say(`下載中 ${++n} / ${N}`)}};await Promise.all([one(),one(),one(),one()]);
+ if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{});say(bad?`有 ${bad} 個檔案沒有下載成功，請確認網路後再按一次。`:'全部內容已下載，沒有網路也能使用。')}catch(e){say('無法保存離線內容，可能是空間不足。')}
+ const e=$('#off');if(e)e.disabled=false}
+const tot=f=>{let r=[0,0,0,0,0];for(const k in D.st)if(!f||f(k)){const v=D.st[k];r[0]+=v[0];r[1]+=v[1];r[2]+=v[2];r[3]+=v[3];r[4]++}return r};
+const who=n=>n?esc(n.replace(/\s*\(.*/,'')+' '+((n.match(/\((.*?)\)/)||[])[1]||'')):'';
+
+const IC={home:'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/>',wrong:'<path d="M4 12a8 8 0 1 1 2.5 5.8"/><path d="M4 20v-5h5"/>',find:'<circle cx="11" cy="11" r="6.5"/><path d="m16 16 5 5"/>',me:'<path d="M5 20v-6M12 20V5M19 20v-9"/>'};
+const tabs=()=>`<nav class="tab" aria-label="主選單"><div>${[['home','章節'],['wrong','錯題'],['find','搜尋'],['me','紀錄']].map(([k,t])=>`<button id="tab-${k}" data-go="${k}" ${view===k?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${IC[k]}</svg>${t}</button>`).join('')}</div></nav>`;
+
+function home(){
+ const t=tot(),rd=Object.keys(D.read).length,nn=CH.filter(c=>c.note).length,s=D.ses,l=D.last&&by[D.last];
+ return `<header class="top"><div class="w"><h1 tabindex="-1">OKU 15 共筆與試題</h1><p>${nn} 章共同筆記，${X.nq.toLocaleString()} 題大家出的模擬題</p>
+ <dl class="stat"><div><dt>已讀章節</dt><dd>${rd} / ${nn}</dd></div><div><dt>作答題數</dt><dd>${t[4]}</dd></div><div><dt>選項答對率</dt><dd>${t[3]?pct(t[2],t[3])+'%':'尚無'}</dd></div></dl>
+ ${s?`<button id="resume" class="btn hi" style="margin-top:16px">繼續測驗：${esc(s.name)}（${s.i+1} / ${s.ids.length}）</button>`:l?`<button id="cont" data-ch="${l.id}" class="btn hi" style="margin-top:16px">繼續閱讀 Ch ${l.n}</button>`:''}</div></header>
+ ${canSave?'':'<div class="w"><p class="warn">這個瀏覽模式無法儲存紀錄，關閉後會消失。請改用一般模式開啟。</p></div>'}
+ <div class="chips" id="chips" role="group" aria-label="選擇 Section">${SEC.map((x,i)=>`<button class="chip" id="sec-${i}" data-sec="${i}" aria-pressed="${i===sec}">${esc(x[1])}</button>`).join('')}</div>
+ <main class="w" style="padding-top:0"><h2 class="sh" style="margin-top:6px">${esc(SEC[sec][0])}</h2>${CH.filter(c=>c.s===sec).map(row).join('')}</main>${tabs()}`}
+function row(c){const w=D.wrong.filter(i=>i.startsWith(c.id+'-')).length,a=tot(k=>k.startsWith(c.id+'-'));
+ const m=[c.note?'筆記':'筆記尚未上傳',c.q?c.q+' 題':'沒有試題'];if(a[4])m.push('答對率 '+pct(a[2],a[3])+'%');if(w)m.push('錯題 '+w);
+ return `<button class="row ${c.note||c.q?'':'off'}" id="ch-${c.id}" data-ch="${c.id}"><span class="no">${c.n}</span><span style="flex:1"><b lang="en">${esc(c.t)}</b><small>${D.read[c.id]?'<span class="rd">已讀</span>　':''}${m.join('，')}</small></span></button>`}
+
+function chap(){const c=by[cur],i=CH.indexOf(c),n=NT[cur];
+ let b='';
+ if(tab==='note'){
+  if(!c.note)b=`<div class="card"><h3>這一章還沒有筆記</h3><p style="margin-top:6px">共筆資料夾裡沒有這章的筆記檔。${c.q?'可以先做試題。':''}</p></div>`;
+  else if(n==='err')b=`<div class="card"><h3>筆記讀取失敗</h3><p style="margin-top:6px">請確認網路後再試一次。</p><button id="retry" class="btn pri">重新讀取</button></div>`;
+  else if(!n)b='<p style="padding:24px 0">讀取筆記中…</p>';
+  else b=`<p class="meta">${c.g?'共筆 '+who(c.g):''}${c.r?'，審稿 '+who(c.r):''}</p><article class="note" id="note">${n.html}</article>
+   <button id="read" class="btn ${D.read[c.id]?'sec':'pri'}" style="margin-top:28px" aria-pressed="${!!D.read[c.id]}">${D.read[c.id]?'已讀，點一下取消':'標為已讀'}</button>${c.q?`<button id="toq" class="btn sec" style="margin-top:12px">做這章的試題（${c.q} 題）</button>`:''}`;
+ }else if(!c.q)b='<div class="card"><h3>這一章沒有試題</h3><p style="margin-top:6px">共筆資料夾裡沒有找到這章的模擬題。</p></div>';
+ else if(!Q)b=NT.q==='err'?'<div class="card"><h3>試題讀取失敗</h3><button id="retry" class="btn pri">重新讀取</button></div>':'<p style="padding:24px 0">讀取試題中…</p>';
+ else{const S=Q[cur],wr=D.wrong.filter(x=>x.startsWith(cur+'-'));
+  b=S.map((s,k)=>{const l=D.sets[cur+'-'+k],bl=s.q.filter(q=>!q.e.length&&!q.w.length).length;return `<div class="card"><h3>${esc(s.l==='模擬考題'?'模擬考題':s.l==='共筆組'||s.l==='審稿組'?s.l+'出題':s.l+' 出題')}${s.src==='note'&&S.length>1?'（筆記內附題）':''}</h3><p class="meta">${s.w?who(s.w)+'，':''}${s.q.length} 題${s.single?'，原題為單選':''}${bl?`，${bl===s.q.length?'':bl+' 題'}原題未附解析`:''}</p>${l?`<p class="meta">上次全對 ${l[0]} / ${l[1]} 題</p>`:''}<button class="btn pri" id="set-${k}" data-set="${k}">${l?'再做一次':'開始作答'}</button></div>`}).join('')+(wr.length?`<button id="cw" class="btn hi" style="margin-top:16px">重練這章的 ${wr.length} 題錯題</button>`:'')}
+ const p=CH[i-1],x=CH[i+1];
+ return `<div class="bar"><div class="w in"><button class="ib" id="back" aria-label="回章節列表">‹ 章節</button><span>Ch ${c.n}</span>${tab==='note'&&n&&n.html?'<button class="ib" id="fs" aria-label="調整字級">字級</button><button class="ib" id="toc">目錄</button>':'<i style="width:60px"></i>'}</div><div class="prog"><i id="pg" style="width:0"></i></div></div>
+ <main class="w"><h1 tabindex="-1" lang="en" style="font-size:25px;font-weight:800;margin-top:18px">${esc(c.t)}</h1><p class="meta" style="margin-top:4px">${esc(SEC[c.s][0])}${c.p?`，書本第 ${esc(c.p)} 頁起`:''}</p>
+ <div class="seg" role="group" aria-label="切換內容"><button id="t-note" aria-pressed="${tab==='note'}">筆記</button><button id="t-quiz" aria-pressed="${tab==='quiz'}">試題${c.q?' '+c.q:''}</button></div>${b}
+ <div class="two" style="margin-top:28px">${p?`<button class="btn sec" id="prev" data-ch="${p.id}">‹ Ch ${p.n}</button>`:'<i></i>'}${x?`<button class="btn sec" id="nextc" data-ch="${x.id}">Ch ${x.n} ›</button>`:'<i></i>'}</div></main>${tabs()}`}
+
+function openCh(id,t,keep){cur=id;if(t)tab=t;view='chap';D.last=id;D.sec=sec=by[id].s;save();render();
+ const pos=D.pos[id];scrollTo(0,0);
+ const c=by[id];const done=()=>{if(view!=='chap'||cur!==id)return;render();if(tab==='note'&&!keep&&pos>.01)requestAnimationFrame(()=>scrollTo(0,pos*(document.documentElement.scrollHeight-innerHeight)));if(typeof keep==='function')requestAnimationFrame(keep)};
+ if(c.note&&(!NT[id]||NT[id]==='err')){NT[id]=0;getJ('n/'+id+'.json').then(n=>{n.html=n.html.replace(/src="img\/([^"]+)"/g,(m,k)=>n.img[k]?`src="${n.img[k]}"`:m);delete n.img;NT[id]=n},()=>NT[id]='err').then(done)}else done();
+ if(c.q&&!Q)loadQ().then(()=>{NT.q=0;if(tab==='quiz'&&view==='chap')render()},()=>{NT.q='err';if(tab==='quiz')render()});
+ $('h1').focus({preventScroll:true})}
+
+function start(name,ids,set,ch){if(!ids.length)return;D.ses={name,ids,ans:[],i:0,dr:{},set:set||null,ch:ch||null};save();go('quiz')}
+function quiz(){const s=D.ses;if(!s)return home();const q=QI[s.ids[s.i]],c=by[q.ch],a=s.ans[s.i],done=!!a,n=q.o.length,last=s.i===s.ids.length-1;
+ const pick=q.set.single||q.neg||q.pick,sg=v=>pick?(v?'○ 應選':'✕ 不選'):(v?'○ 正確':'✕ 錯誤'),left=q.pick?(Object.values(s.dr).includes(1)?0:1):n-Object.keys(s.dr).length,hit=done?a.filter((x,k)=>x===q.t[k]).length:0;
+ const src=q.set.l+(q.set.w?' '+q.set.w.replace(/\s*\(.*/,''):'');
+ const hint=q.neg?'題目問的是錯誤或不包含的項目，符合題目所問的選「○ 應選」。':q.pick?'這題有「以上皆是」這類選項，請選一個答案。':q.set.single?'原題為單選題。請逐項判斷是否為應選答案。':'正確的可能不只一個，也可能全錯，請逐項判斷。';
+ return `<div class="bar"><div class="w in"><button class="ib" id="exit">離開</button><span>${esc(s.name)}</span><span style="flex:none;font-variant-numeric:tabular-nums">${s.i+1} / ${s.ids.length}</span></div><div class="prog"><i style="width:${(s.i+(done?1:0))/s.ids.length*100}%"></i></div></div>
+ <main class="w" style="padding-top:16px;padding-bottom:140px"><span class="tagx">Ch ${c.n}</span><span class="tagx">${esc(src)}</span>${q.neg?'<span class="tagx k">反向題</span>':''}${q.s?'':'<span class="tagx">原題無題幹</span>'}
+ <h1 tabindex="-1" class="stem">${q.s?rich(q.s):'判斷下列敘述是否正確'}</h1>
+ ${done?`<div class="res ${hit===n?'':'b'}" id="res" role="status"><b>${hit===n?'全部答對':`答對 ${hit} / ${n} 項`}</b>${q.t.some(x=>x)?`原題答案：${q.t.map((x,k)=>x?L[k]:'').filter(Boolean).join('、')}`:'原題答案：全部皆非'}</div>`:`<p class="meta" style="margin-top:6px">${hint}</p>`}
+ ${q.o.map((o,k)=>{const good=done&&a[k]===q.t[k];return `<div class="op ${done?good?'g':'b':''}" role="group" aria-labelledby="o${k}"><p class="t" id="o${k}"><b>${L[k]}</b><span>${rich(o)}</span></p>${done?`<p class="v">答案 ${sg(q.t[k])}${good?'':`，你選 ${sg(a[k])}`}</p>${q.w[k]?`<p class="y">${rich(q.w[k])}</p>`:''}`:q.pick?`<div class="yn" style="grid-template-columns:1fr"><button id="p${k}" data-one="${k}" aria-pressed="${s.dr[k]===1}">選這個</button></div>`:`<div class="yn">${[1,0].map(v=>`<button id="p${k}-${v}" data-k="${k}" data-v="${v}" aria-pressed="${s.dr[k]===v}">${sg(v)}</button>`).join('')}</div>`}</div>`}).join('')}
+ ${done?`<section class="exp"><h3>${q.e.length?'原題解析':q.w.length?'出處':'原題未附解析'}</h3>${q.e.length?q.e.map(x=>`<p>${rich(x)}</p>`).join(''):''}<p class="meta">${q.w.length&&!q.e.length?'逐項解析已列在各選項下方，':q.e.length?'':'原出題者只給答案，沒有寫解析。'}來源：OKU 15 Ch ${c.n}，${esc(src)}</p>${c.note?`<button id="tonote" class="btn sec" style="margin-top:12px">看這章筆記</button>`:''}</section>`:''}</main>
+ <div class="foot"><div class="w">${done?`<button id="next" class="btn pri">${last?'看成績':'下一題'}</button>`:`<button id="check" class="btn pri" ${left?'disabled':''}>${left?q.pick?'請選一個答案':`還有 ${left} 個選項未判斷`:'對答案'}</button>`}</div></div>`}
+function check(){const s=D.ses,q=QI[s.ids[s.i]],n=q.o.length,a=q.o.map((_,k)=>s.dr[k]===1?1:0);s.ans[s.i]=a;const h=a.filter((x,k)=>x===q.t[k]).length,v=D.st[q.id]||[0,0,0,0];
+ D.st[q.id]=[v[0]+1,v[1]+(h===n?1:0),v[2]+h,v[3]+n];if(h===n)D.wrong=D.wrong.filter(i=>i!==q.id);else if(!D.wrong.includes(q.id))D.wrong.push(q.id);s.dr={};save();render();$('#res').scrollIntoView({block:'center'})}
+function done(){const s=D.ses,f=s.ids.filter((id,i)=>s.ans[i]&&s.ans[i].every((x,k)=>x===QI[id].t[k])).length;let o=0,t=0;s.ids.forEach((id,i)=>{(s.ans[i]||[]).forEach((x,k)=>{t++;if(x===QI[id].t[k])o++})});
+ return `<header class="top"><div class="w"><h1 tabindex="-1">${f===s.ids.length?'全部答對':'本次成績'}</h1><p>${esc(s.name)}</p><dl class="stat" style="grid-template-columns:1fr 1fr"><div><dt>整題全對</dt><dd>${f} / ${s.ids.length} 題</dd></div><div><dt>選項答對率</dt><dd>${pct(o,t)}%</dd></div></dl></div></header>
+ <main class="w"><h2 class="sh">逐題結果</h2>${s.ids.map((id,i)=>{const q=QI[id],g=s.ans[i].every((x,k)=>x===q.t[k]);return `<button class="row" id="rv-${i}" data-rv="${i}"><span class="no" style="color:var(--${g?'good':'bad'})">${g?'○':'✕'}</span><span style="flex:1"><b style="font-weight:600">${i+1}. ${esc((q.s||q.o[0]).slice(0,70))}</b></span></button>`}).join('')}
+ <div style="display:grid;gap:12px;margin-top:20px">${f<s.ids.length?'<button id="again" class="btn pri">重練答錯的題目</button>':''}<button id="fin" class="btn sec">${s.ch?'回到 Ch '+by[s.ch].n:'回首頁'}</button></div></main>`}
+
+function wrong(){const g={};D.wrong.forEach(i=>(g[i.slice(0,2)]=g[i.slice(0,2)]||[]).push(i));const k=Object.keys(g).sort();
+ return `<header class="top"><div class="w"><h1 tabindex="-1">錯題重練</h1><p>${k.length?`${D.wrong.length} 題待重練，整題全對後會自動移除`:'目前沒有錯題。答錯任何一項的題目會收進這裡。'}</p></div></header><main class="w">
+ ${k.length?`<button id="wa" class="btn pri" style="margin-top:18px">全部重練（隨機順序）</button>${k.map(c=>`<button class="row" id="w-${c}" data-w="${c}"><span class="no">${by[c].n}</span><span style="flex:1"><b lang="en">${esc(by[c].t)}</b><small>${g[c].length} 題</small></span></button>`).join('')}`:''}
+ <h2 class="sh">跨章練習</h2><p class="meta">從全部試題隨機抽題。</p><div class="two" style="margin-top:10px"><button class="btn sec" id="r10" data-r="10">隨機 10 題</button><button class="btn sec" id="r30" data-r="30">隨機 30 題</button></div>
+ <h2 class="sh">依 Section 抽 20 題</h2>${SEC.map((x,i)=>`<button class="row" id="rs-${i}" data-rs="${i}" style="min-height:52px"><b>${esc(x[0])}</b></button>`).join('')}</main>${tabs()}`}
+
+function find(){return `<header class="top"><div class="w"><h1 tabindex="-1">搜尋</h1><p>搜尋全部筆記、章名與試題</p></div></header><main class="w"><label for="q" class="meta" style="display:block;margin:16px 0 6px">關鍵字，中英文都可以</label><input type="search" id="q" value="${esc(term)}" placeholder="例如 AMPA 或 骨壞死" autocomplete="off" autocapitalize="off" enterkeyhint="search"><div id="sr" class="sr" aria-live="polite"></div></main>${tabs()}`}
+let tm;
+async function search(){const el=$('#sr'),t=term.trim().toLowerCase();if(!el)return;if(t.length<2&&!/[\u4e00-\u9fff]{1}/.test(t)||!t){el.innerHTML='<p class="meta" style="margin-top:14px">請輸入至少兩個字。</p>';return}
+ if(!SR||!Q){el.innerHTML='<p style="margin-top:14px">讀取索引中…</p>';try{if(!SR)SR=await getJ('search.json');await loadQ()}catch(e){el.innerHTML='<p class="warn">索引讀取失敗，請確認網路後再輸入一次。</p>';return}if(term.trim().toLowerCase()!==t||view!=='find')return}
+ const W=t.split(/\s+/),has=s=>{s=s.toLowerCase();return W.every(w=>s.includes(w))},sn=s=>{const p=Math.max(0,s.toLowerCase().indexOf(W[0])-28);let x=esc((p?'…':'')+s.slice(p,p+110)+(s.length>p+110?'…':''));for(const w of W)x=x.replace(new RegExp(esc(w).replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'gi'),'<mark>$&</mark>');return x};
+ const cs=CH.filter(c=>has(c.t)),nt=[];for(const c in SR)for(const[id,h,x]of SR[c])if(has(h+' '+x))nt.push([c,id,h,x]);
+ const qs=Object.values(QI).filter(q=>has(q.s+' '+q.o.join(' ')+' '+q.e.join(' ')+' '+q.w.join(' ')));
+ el.innerHTML=(cs.length?`<h2 class="sh">章節</h2>${cs.map(row).join('')}`:'')+`<h2 class="sh">筆記段落 ${nt.length}</h2>${nt.slice(0,60).map(([c,id,h,x])=>`<button class="row" data-ns="${c}|${id}"><span class="no">${by[c].n}</span><span style="flex:1"><b>${esc(h||by[c].t)}</b><small>${sn(has(x)?x:h+' '+x)}</small></span></button>`).join('')||'<p class="meta">沒有符合的段落。</p>'}${nt.length>60?'<p class="meta" style="margin-top:8px">只列出前 60 筆，請加上更多關鍵字。</p>':''}<h2 class="sh">試題 ${qs.length}</h2>${qs.length?`<button class="btn sec" id="sq" style="margin-top:6px">練習這 ${Math.min(qs.length,50)} 題</button>`:'<p class="meta">沒有符合的試題。</p>'}`;
+ const b=$('#sq');if(b)b.onclick=()=>start('搜尋：'+term.trim(),qs.slice(0,50).map(q=>q.id))}
+
+function me(){const t=tot();return `<header class="top"><div class="w"><h1 tabindex="-1">紀錄與設定</h1><p>紀錄只存在這台裝置的瀏覽器</p><dl class="stat"><div><dt>整題全對率</dt><dd>${t[0]?pct(t[1],t[0])+'%':'尚無'}</dd></div><div><dt>選項答對率</dt><dd>${t[3]?pct(t[2],t[3])+'%':'尚無'}</dd></div><div><dt>待重練</dt><dd>${D.wrong.length}</dd></div></dl></div></header>
+ <main class="w"><h2 class="sh">各 Section 進度</h2>${SEC.map((x,i)=>{const C=CH.filter(c=>c.s===i),n=C.filter(c=>c.note),r=n.filter(c=>D.read[c.id]).length,a=tot(k=>by[k.slice(0,2)].s===i),q=C.reduce((s,c)=>s+c.q,0);return `<div style="padding:12px 0;border-bottom:1px solid var(--line)"><b>${esc(x[0])}</b><div class="prog" style="margin:8px 0;height:8px;border-radius:4px;overflow:hidden"><i style="width:${pct(r,n.length)}%"></i></div><p class="meta">筆記 ${r} / ${n.length} 章，試題 ${a[4]} / ${q} 題${a[3]?`，選項答對率 ${pct(a[2],a[3])}%`:''}</p></div>`}).join('')}
+ <h2 class="sh">外觀</h2><div class="two" style="grid-template-columns:repeat(3,1fr);margin-top:8px">${[['','跟隨系統'],['light','淺色'],['dark','深色']].map(([m,x])=>`<button class="btn ${(document.documentElement.dataset.mode||'')===m?'pri':'sec'}" style="font-size:16px;padding:6px" id="m-${m||'auto'}" data-m="${m}" aria-pressed="${(document.documentElement.dataset.mode||'')===m}">${x}</button>`).join('')}</div>
+ <h2 class="sh">備份與還原</h2><p class="meta">換手機或換瀏覽器時，把備份文字貼過去就能接續。</p><button class="btn sec" id="bk" style="margin-top:10px">備份與還原</button><button class="btn sec" id="clr" style="margin-top:12px;color:var(--bad)">清除全部紀錄</button>
+ <h2 class="sh">離線使用</h2><p class="meta" id="ofs" role="status">讀過的章節會自動保留。按下面可一次下載全部，約 31 MB，建議用 Wi-Fi。</p><button class="btn sec" id="off" style="margin-top:10px">下載全部內容</button><h2 class="sh">內容來源</h2><p style="margin-top:6px">筆記與試題來自 OKU 15 共同筆記資料夾，由各院住院醫師撰寫與審稿，內容、答案與詳解都保留原樣，未經改寫。姓名依共筆進度分配表。</p><p style="margin-top:10px">還沒有筆記的章節：${CH.filter(c=>!c.note).map(c=>c.n).join('、')}。</p></main>${tabs()}`}
+
+function render(){const f=document.activeElement&&document.activeElement.id,cs=$('#chips')&&$('#chips').scrollLeft;app.innerHTML=({home,chap,quiz,done,wrong,find,me})[view]();
+ if(view==='chap'&&tab==='note'&&$('#note'))for(const i of document.querySelectorAll('#note img')){i.tabIndex=0;i.setAttribute('role','button');i.alt=i.alt||'筆記圖片，點擊放大'}
+ if(cs&&$('#chips'))$('#chips').scrollLeft=cs;if(f&&document.getElementById(f))document.getElementById(f).focus({preventScroll:true});
+ if(view==='find'&&term)search();prog()}
+function go(v){view=v;render();scrollTo(0,0);const h=$('h1');if(h)h.focus({preventScroll:true});if(v==='home'){const c=$('.chip[aria-pressed=true]');if(c)$('#chips').scrollLeft=c.offsetLeft-24}}
+const needQ=f=>loadQ().then(f,()=>box('試題讀取失敗','<p>請確認網路後再試一次。</p>'));
+function box(t,h){dlg.innerHTML=`<div class="hd2"><span>${esc(t)}</span><button class="ib" id="dx">關閉</button></div><div class="bd">${h}</div>`;if(!dlg.open)dlg.showModal();$('#dx').onclick=()=>dlg.close()}
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+let sv;function prog(){if(view!=='chap'||tab!=='note'||!$('#note'))return;const h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(1,scrollY/h):0;$('#pg').style.width=p*100+'%';clearTimeout(sv);const c=cur;sv=setTimeout(()=>{if(view==='chap'&&cur===c){D.pos[c]=+p.toFixed(4);save()}},400)}
+addEventListener('scroll',prog,{passive:true});
+function zoom(src){let z=1;lb.innerHTML=`<button class="cl" id="lx">關閉</button><img alt="放大圖片" src="${esc(src)}"><div class="zm"><button id="z0">縮小</button><button id="z1">放大</button></div>`;lb.showModal();const im=lb.querySelector('img'),fit=()=>{const W=lb.clientWidth,H=lb.clientHeight,s=Math.min(W/im.naturalWidth,H/im.naturalHeight);const w=im.naturalWidth*s*z,cx=(lb.scrollLeft+W/2)/Math.max(lb.scrollWidth,1),cy=(lb.scrollTop+H/2)/Math.max(lb.scrollHeight,1);im.style.width=w+'px';im.style.marginTop=Math.max(0,(H-im.naturalHeight*s*z)/2)+'px';lb.scrollLeft=cx*lb.scrollWidth-W/2;lb.scrollTop=cy*lb.scrollHeight-H/2};
+ im.complete?fit():im.onload=fit;$('#lx').onclick=()=>lb.close();$('#z1').onclick=()=>{z=Math.min(6,z*1.5);fit()};$('#z0').onclick=()=>{z=Math.max(1,z/1.5);fit()};im.onclick=()=>{z=z>1?1:2.2;fit()};
+ let d0,z0;lb.ontouchstart=e=>{if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=z}};lb.ontouchmove=e=>{if(e.touches.length===2&&d0){e.preventDefault();z=Math.min(6,Math.max(1,z0*Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY)/d0));fit()}}}
+function jump(id){const e=document.getElementById(id);if(!e)return;const d=e.closest('details');if(d)d.open=true;scrollTo(0,e.getBoundingClientRect().top+scrollY-74);e.classList.add('hit');setTimeout(()=>e.classList.remove('hit'),1800)}
+app.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('#note img')){e.preventDefault();zoom(e.target.src)}});
+app.addEventListener('input',e=>{if(e.target.id==='q'){term=e.target.value;clearTimeout(tm);tm=setTimeout(search,250)}});
+app.addEventListener('click',e=>{
+ if(e.target.matches('#note img,.exp img,.y img'))return zoom(e.target.src);
+ const b=e.target.closest('button');if(!b)return;const d=b.dataset,s=D.ses;
+ if(d.go)return go(d.go);
+ if(d.sec){sec=D.sec=+d.sec;save();return render()}
+ if(d.ns){const[c,id]=d.ns.split('|');return openCh(c,'note',()=>jump(id))}
+ if(d.ch)return openCh(d.ch,b.id==='cont'?'note':view==='chap'?tab:by[d.ch].note?'note':'quiz');
+ if(d.k){s.dr[d.k]=+d.v;save();return render()}
+ if(d.one){s.dr={[d.one]:1};save();return render()}
+ if(d.set){const k=+d.set;return start('Ch '+by[cur].n+' '+Q[cur][k].l,Q[cur][k].q.map(q=>q.id),cur+'-'+k,cur)}
+ if(d.rv){s.i=+d.rv;D.rev=1;view='quiz';render();$('#next').textContent='回成績';scrollTo(0,0);return}
+ if(d.w)return needQ(()=>start('Ch '+by[d.w].n+' 錯題',shuf(D.wrong.filter(i=>i.startsWith(d.w+'-'))),null,d.w));
+ if(d.r)return needQ(()=>start('隨機 '+d.r+' 題',shuf(Object.keys(QI)).slice(0,+d.r)));
+ if(d.rs)return needQ(()=>start(SEC[d.rs][1]+' 抽題',shuf(Object.keys(QI).filter(i=>by[i.slice(0,2)].s===+d.rs)).slice(0,20)));
+ if('m'in d){d.m?document.documentElement.dataset.mode=d.m:delete document.documentElement.dataset.mode;try{d.m?localStorage.setItem('oku-notes-mode',d.m):localStorage.removeItem('oku-notes-mode')}catch(e){}return render()}
+ switch(b.id){
+ case'back':return go('home');
+ case'off':return offline(b);
+ case'resume':return needQ(()=>{if(!D.ses)return go('home');D.ses.ans.length===D.ses.ids.length?go('done'):go('quiz')});
+ case't-note':case't-quiz':{const t=b.id.slice(2);if(t!==tab)openCh(cur,t);return}
+ case'toq':return openCh(cur,'quiz');
+ case'retry':NT.q=0;return openCh(cur,tab);
+ case'read':D.read[cur]?delete D.read[cur]:D.read[cur]=1;save();return render();
+ case'cw':return start('Ch '+by[cur].n+' 錯題',shuf(D.wrong.filter(i=>i.startsWith(cur+'-'))),null,cur);
+ case'wa':return needQ(()=>start('錯題重練',shuf(D.wrong)));
+ case'toc':box('目錄',`<div class="toc">${NT[cur].toc.map(([t,x],i)=>`<button data-j="s${i+1}" class="${t==='li'?'l3':'l'+t[1]}">${esc(x)}</button>`).join('')||'<p>這章沒有小標題。</p>'}</div>`);dlg.querySelector('.toc').onclick=e=>{const j=e.target.closest('[data-j]');if(j){dlg.close();jump(j.dataset.j)}};return;
+ case'fs':{const g=()=>parseInt(getComputedStyle(document.documentElement).getPropertyValue('--fs'));box('字級',`<p id="fx" style="text-align:center;font-size:${g()}px">骨科 Orthopaedic 筆記</p><div class="two" style="margin-top:14px"><button class="btn sec" id="f0">縮小</button><button class="btn sec" id="f1">放大</button></div>`);const f=n=>{const v=Math.min(23,Math.max(15,g()+n));document.documentElement.style.setProperty('--fs',v+'px');$('#fx').style.fontSize=v+'px';try{localStorage.setItem('oku-notes-fs',v)}catch(e){}};$('#f0').onclick=()=>f(-1);$('#f1').onclick=()=>f(1);return}
+ case'check':return check();
+ case'next':if(D.rev){delete D.rev;s.i=s.ids.length-1;return go('done')}if(s.i<s.ids.length-1){s.i++;save();go('quiz')}else{if(s.set){D.sets[s.set]=[s.ids.filter((id,i)=>s.ans[i].every((x,k)=>x===QI[id].t[k])).length,s.ids.length]}save();go('done')}return;
+ case'exit':if(D.rev){delete D.rev;s.i=s.ids.length-1;return go('done')}save();return s.ch?openCh(s.ch,'quiz'):go('home');
+ case'tonote':{const c=QI[s.ids[s.i]].ch;delete D.rev;save();return openCh(c,'note')}
+ case'again':{const w=s.ids.filter((id,i)=>!s.ans[i].every((x,k)=>x===QI[id].t[k]));return start('錯題重練',w,null,s.ch)}
+ case'fin':{const c=s.ch;D.ses=null;save();return c?openCh(c,'quiz'):go('home')}
+ case'bk':{const m=()=>JSON.stringify({v:1,d:{...D,ses:null}});box('備份與還原',`<label class="meta" for="bt">備份文字，整段複製保存</label><textarea id="bt" rows="5" readonly></textarea><button class="btn pri" id="bc" style="margin-top:10px">複製</button><label class="meta" for="rt" style="display:block;margin-top:20px">把備份文字貼在這裡還原，會取代目前紀錄</label><textarea id="rt" rows="4"></textarea><button class="btn sec" id="rb" style="margin-top:10px">還原</button><p id="bm" role="status" style="margin-top:10px;font-weight:700"></p>`);const T=$('#bt');T.value=m();$('#bc').onclick=async()=>{try{await navigator.clipboard.writeText(T.value);$('#bm').textContent='已複製'}catch(e){T.focus();T.select();$('#bm').textContent='請長按選取的文字後複製'}};$('#rb').onclick=()=>{try{const j=JSON.parse($('#rt').value);if(j.v!==1||!isO(j.d)||!isO(j.d.st))throw 0;D=clean(j.d);save();render();T.value=m();$('#bm').textContent='已還原'}catch(e){$('#bm').textContent='格式不對，沒有變更任何紀錄'}};return}
+ case'clr':box('清除全部紀錄','<p>已讀標記、答題紀錄與錯題都會刪除，無法復原。</p><button class="btn sec" id="cy" style="margin-top:14px;color:var(--bad)">確定清除</button>');$('#cy').onclick=()=>{D=blank();save();dlg.close();render()};return;
+ }});
+if('scrollRestoration'in history)history.scrollRestoration='manual';
+go('home');
+}
+</script>
+<script>if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body>
+</html>
