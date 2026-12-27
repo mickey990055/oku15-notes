@@ -49,6 +49,10 @@ main{padding-bottom:110px}
 .ib{min-width:48px;min-height:48px;padding:0 6px;font-weight:700;color:var(--link);font-size:16px;white-space:nowrap}
 .seg{display:grid;grid-template-columns:1fr 1fr;gap:0;border:2px solid var(--brand);border-radius:12px;overflow:hidden;margin:14px 0}.seg button{min-height:46px;font-weight:700;font-size:17px}.seg [aria-pressed=true]{background:var(--brand);color:#fff}
 .meta{font-size:15px;color:var(--dim)}
+/* 閱讀筆記時收起上下工具列 */
+.bar,nav.tab{transition:transform .22s}.hb .bar{transform:translateY(-101%)}.hb nav.tab{transform:translateY(101%)}
+#tip{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);width:max-content;max-width:calc(100% - 32px);background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 18px;font-size:16px;font-weight:600;text-align:center;z-index:30;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.bar,nav.tab{transition:none}}
 .prog{height:5px;background:var(--line)}.prog i{display:block;height:100%;background:var(--hl)}
 /* note */
 .note{font-size:var(--fs);line-height:1.75}
@@ -164,7 +168,7 @@ function chap(){const c=by[cur],i=CH.indexOf(c),n=NT[cur];
 
 function openCh(id,t,keep){cur=id;if(t)tab=t;view='chap';D.last=id;D.sec=sec=by[id].s;save();render();
  const pos=D.pos[id];scrollTo(0,0);
- const c=by[id];const done=()=>{if(view!=='chap'||cur!==id)return;render();if(tab==='note'&&!keep&&pos>.01)requestAnimationFrame(()=>scrollTo(0,pos*(document.documentElement.scrollHeight-innerHeight)));if(typeof keep==='function')requestAnimationFrame(keep)};
+ const c=by[id];const done=()=>{if(view!=='chap'||cur!==id)return;render();if(tab==='note'&&!keep&&pos>.01)requestAnimationFrame(()=>{still();scrollTo(0,pos*(document.documentElement.scrollHeight-innerHeight))});if(typeof keep==='function')requestAnimationFrame(keep)};
  if(c.note&&(!NT[id]||NT[id]==='err')){NT[id]=0;getJ('n/'+id+'.json').then(n=>{n.html=n.html.replace(/src="img\/([^"]+)"/g,(m,k)=>n.img[k]?`src="${n.img[k]}"`:m);delete n.img;NT[id]=n},()=>NT[id]='err').then(done)}else done();
  if(c.q&&!Q)loadQ().then(()=>{NT.q=0;if(tab==='quiz'&&view==='chap')render()},()=>{NT.q='err';if(tab==='quiz')render()});
  $('h1').focus({preventScroll:true})}
@@ -210,7 +214,17 @@ function me(){const t=tot();return `<header class="top"><div class="w"><h1 tabin
  <h2 class="sh">備份與還原</h2><p class="meta">換手機或換瀏覽器時，把備份文字貼過去就能接續。</p><button class="btn sec" id="bk" style="margin-top:10px">備份與還原</button><button class="btn sec" id="clr" style="margin-top:12px;color:var(--bad)">清除全部紀錄</button>
  <h2 class="sh">離線使用</h2><p class="meta" id="ofs" role="status">讀過的章節會自動保留。按下面可一次下載全部，約 31 MB，建議用 Wi-Fi。</p><button class="btn sec" id="off" style="margin-top:10px">下載全部內容</button><h2 class="sh">內容來源</h2><p style="margin-top:6px">筆記與試題來自 OKU 15 共同筆記資料夾，由各院住院醫師撰寫與審稿，內容、答案與詳解都保留原樣，未經改寫。姓名依共筆進度分配表。</p><p style="margin-top:10px">還沒有筆記的章節：${CH.filter(c=>!c.note).map(c=>c.n).join('、')}。</p></main>${tabs()}`}
 
-function render(){const f=document.activeElement&&document.activeElement.id,cs=$('#chips')&&$('#chips').scrollLeft;app.innerHTML=({home,chap,quiz,done,wrong,find,me})[view]();
+// 往下捲收起，往回捲一段、回到頂端或點一下內文叫回；程式自己捲動（跳轉、還原位置）時不動作
+let ly=0,run=0,hold=0;const reading=()=>view==='chap'&&tab==='note'&&!!$('#note');
+function bars(show){const H=document.documentElement.classList;ly=Math.max(0,scrollY);run=0;if(show||!reading())return H.remove('hb');if(H.contains('hb'))return;H.add('hb');
+ try{if(localStorage.getItem('oku-notes-tip'))return;localStorage.setItem('oku-notes-tip','1')}catch(e){return}
+ const t=document.createElement('div');t.id='tip';t.setAttribute('role','status');t.textContent='點一下內文，工具列就會出現';document.body.append(t);setTimeout(()=>t.remove(),3500)}
+function still(){hold=performance.now()+350;bars(true)}
+function hide(){const y=Math.min(Math.max(0,scrollY),document.documentElement.scrollHeight-innerHeight),d=y-ly;ly=y;if(!reading()||performance.now()<hold||dlg.open||lb.open)return;
+ if(y<40)return bars(true);run=d>0===run>0?run+d:d;if(run>30)bars(false);else if(run<-120)bars(true)}
+addEventListener('scroll',hide,{passive:true});
+app.addEventListener('focusin',e=>{if(e.target.closest('.bar,nav.tab'))bars(true)});
+function render(){still();const f=document.activeElement&&document.activeElement.id,cs=$('#chips')&&$('#chips').scrollLeft;app.innerHTML=({home,chap,quiz,done,wrong,find,me})[view]();
  if(view==='chap'&&tab==='note'&&$('#note'))for(const i of document.querySelectorAll('#note img')){i.tabIndex=0;i.setAttribute('role','button');i.alt=i.alt||'筆記圖片，點擊放大'}
  if(cs&&$('#chips'))$('#chips').scrollLeft=cs;if(f&&document.getElementById(f))document.getElementById(f).focus({preventScroll:true});
  if(view==='find'&&term)search();prog()}
@@ -223,12 +237,12 @@ addEventListener('scroll',prog,{passive:true});
 function zoom(src){let z=1;lb.innerHTML=`<button class="cl" id="lx">關閉</button><img alt="放大圖片" src="${esc(src)}"><div class="zm"><button id="z0">縮小</button><button id="z1">放大</button></div>`;lb.showModal();const im=lb.querySelector('img'),fit=()=>{const W=lb.clientWidth,H=lb.clientHeight,s=Math.min(W/im.naturalWidth,H/im.naturalHeight);const w=im.naturalWidth*s*z,cx=(lb.scrollLeft+W/2)/Math.max(lb.scrollWidth,1),cy=(lb.scrollTop+H/2)/Math.max(lb.scrollHeight,1);im.style.width=w+'px';im.style.marginTop=Math.max(0,(H-im.naturalHeight*s*z)/2)+'px';lb.scrollLeft=cx*lb.scrollWidth-W/2;lb.scrollTop=cy*lb.scrollHeight-H/2};
  im.complete?fit():im.onload=fit;$('#lx').onclick=()=>lb.close();$('#z1').onclick=()=>{z=Math.min(6,z*1.5);fit()};$('#z0').onclick=()=>{z=Math.max(1,z/1.5);fit()};im.onclick=()=>{z=z>1?1:2.2;fit()};
  let d0,z0;lb.ontouchstart=e=>{if(e.touches.length===2){d0=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);z0=z}};lb.ontouchmove=e=>{if(e.touches.length===2&&d0){e.preventDefault();z=Math.min(6,Math.max(1,z0*Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY)/d0));fit()}}}
-function jump(id){const e=document.getElementById(id);if(!e)return;const d=e.closest('details');if(d)d.open=true;scrollTo(0,e.getBoundingClientRect().top+scrollY-74);e.classList.add('hit');setTimeout(()=>e.classList.remove('hit'),1800)}
+function jump(id){const e=document.getElementById(id);if(!e)return;still();const d=e.closest('details');if(d)d.open=true;scrollTo(0,e.getBoundingClientRect().top+scrollY-74);e.classList.add('hit');setTimeout(()=>e.classList.remove('hit'),1800)}
 app.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('#note img')){e.preventDefault();zoom(e.target.src)}});
 app.addEventListener('input',e=>{if(e.target.id==='q'){term=e.target.value;clearTimeout(tm);tm=setTimeout(search,250)}});
 app.addEventListener('click',e=>{
  if(e.target.matches('#note img,.exp img,.y img'))return zoom(e.target.src);
- const b=e.target.closest('button');if(!b)return;const d=b.dataset,s=D.ses;
+ const b=e.target.closest('button');if(!b){if(reading()&&e.target.closest('main')&&!e.target.closest('a,summary')&&!String(getSelection()))bars(document.documentElement.classList.contains('hb'));return}const d=b.dataset,s=D.ses;
  if(d.go)return go(d.go);
  if(d.sec){sec=D.sec=+d.sec;save();return render()}
  if(d.ns){const[c,id]=d.ns.split('|');return openCh(c,'note',()=>jump(id))}
